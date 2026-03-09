@@ -1,0 +1,4 @@
+check,median_ns,overhead_pct
+single_check,5861.0,0.0
+dual_check,8446.0,44.1051015185122
+dual+spot_k16,10069.0,71.79662173690497
